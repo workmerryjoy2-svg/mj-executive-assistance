@@ -32,9 +32,12 @@
 .worksheet-bars{list-style:none;margin:0;padding:12px 15px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .worksheet-bars meter{display:block;width:100%;height:12px;accent-color:var(--sheet-accent)}
 .worksheet-bars meter::-webkit-meter-optimum-value{background:var(--sheet-accent)}
-.worksheet .calendar-slots td{width:18%;height:47px;background:#fffcf5}
-.worksheet .calendar-slots td.calendar-booked{background:var(--sheet-tint)}
-.calendar-slots strong{display:block}
+.worksheet.schedule{min-width:920px;--sheet-accent:#344454;--sheet-tint:#edf2f6}
+.worksheet .appointment-summary .done{border-top:3px solid #378157}
+.worksheet .appointment-summary .waiting{border-top:3px solid #bf8a28}
+.worksheet .appointment-summary .attention{border-top:3px solid #bd6352}
+.schedule tbody tr:nth-child(even){background:#f8f9fa}
+.schedule tbody td:nth-child(3){white-space:nowrap}
 .worksheet .sheet-note{margin:0;max-width:none;padding:10px 15px;background:#f8f9fa}
 @media(max-width:620px){.worksheet{min-width:570px}}
 .worksheet.report{min-width:0;--sheet-accent:#344454;--sheet-tint:#edf2f6}
@@ -79,7 +82,7 @@ const samples = [
   ],
   [
     "Appointment & Scheduling Tracker",
-    "A single view of appointments, confirmations and follow-up actions.",
+    "A weekly register showing appointment details, staff assignments and outstanding confirmations.",
     [
       "Date / time (PHT)",
       "Appointment",
@@ -263,7 +266,7 @@ const statusColors = {
   Complete: 'done', Confirmed: 'done', Delivered: 'done', Formatted: 'done', Entered: 'done',
   Pending: 'waiting', 'Awaiting approval': 'waiting', Requested: 'waiting',
   'In progress': 'active', 'In transit': 'active', 'For review': 'active', 'For approval': 'active', Planned: 'active',
-  Reschedule: 'attention'
+  Booked: 'active', 'Pending confirmation': 'waiting', 'Reschedule requested': 'attention'
 };
 
 function renderSampleCell(value, heading) {
@@ -289,20 +292,22 @@ const taskRows = [
 samples[0][2] = ['ID','Task','Owner','Priority','Due','Status','Follow-up'];
 samples[0][3] = taskRows;
 
-samples[1][2] = ['Time (PHT)','Mon · Dec 7','Tue · Dec 8','Wed · Dec 9','Thu · Dec 10','Fri · Dec 11'];
+samples[1][2] = ['Day / Date','Time Block (PHT)','Client / Contact','Appointment Type','Assigned Staff','Booking Status','Confirmation Status','Notes'];
 samples[1][3] = [
-  ['9:00 AM','','','','Intake call · Confirmed',''],
-  ['10:00 AM','Consultation · Confirmed','','','','Weekly review · Confirmed'],
-  ['11:00 AM','','','Team call · Reschedule','',''],
-  ['1:00 PM','','','','',''],
-  ['2:00 PM','','Service booking · Pending','','',''],
-  ['3:00 PM','Project check-in · Confirmed','','','','']
+  ['Mon, Jun 16','09:00–09:30','Avery Hale','Intro call','Maya Cruz','Booked','Confirmed','Call details sent'],
+  ['Mon, Jun 16','14:00–14:30','Jordan Bell','Planning call','Leo Santos','Booked','Confirmed','Agenda attached'],
+  ['Tue, Jun 17','10:00–10:45','Casey Morgan','Document review','Nina Reyes','Booked','Pending confirmation','Reminder sent Monday'],
+  ['Tue, Jun 17','15:00–15:30','Riley Foster','Follow-up call','Maya Cruz','Booked','Confirmed','Video link shared'],
+  ['Wed, Jun 18','09:30–10:00','Sam Rivera','Schedule review','Iris Lim','Booked','Confirmed','Availability received'],
+  ['Wed, Jun 18','13:00–13:30','Alex Quinn','Project check-in','Leo Santos','Booked','Reschedule requested','Awaiting alternate time'],
+  ['Thu, Jun 19','11:00–11:30','Taylor Reed','Intake call','Nina Reyes','Booked','Pending confirmation','Follow up by Wednesday'],
+  ['Thu, Jun 19','16:00–16:30','Drew Ellis','Planning call','Maya Cruz','Booked','Confirmed','Time zone checked'],
+  ['Fri, Jun 20','10:30–11:00','Blair Hayes','Weekly wrap-up','Iris Lim','Booked','Confirmed','Summary to follow']
 ];
-samples[1][4] = 'Booking follow-ups: Confirm Tuesday’s service booking and request alternate times for Wednesday’s team call.';
 
 const worksheets = [
   ['track','Project task dashboard','Onboarding, operations and reporting · Week of Dec 7, 2026'],
-  ['schedule','Weekly appointment schedule','Dec 7–11, 2026 · Philippine Time (PHT)'],
+  ['schedule','Weekly appointment schedule','Week of June 16–20, 2025 · Fictional appointments · Philippine Time (PHT)'],
   ['report','Daily administrative handoff','Wednesday, June 18, 2025 · Prepared by MJ'],
   ['travel','Trip itinerary and booking register','Singapore ↔ Bangkok · Jan 12–15, 2027 · All times local'],
   ['docs','Document preparation and review register','Workshop registration packet · Review copy'],
@@ -323,11 +328,13 @@ function taskDashboard(rows) {
   }).join('')}</ul>`;
 }
 
-function calendarCell(value, column) {
-  if (column === 0) return `<th scope="row">${value}</th>`;
-  if (!value) return '<td></td>';
-  const [booking, status] = value.split(' · ');
-  return `<td class="calendar-booked"><strong>${booking}</strong>${renderSampleCell(status, 'Status')}</td>`;
+function appointmentSummary(rows, confirmationColumn) {
+  const statuses = [['Confirmed', 'done'], ['Pending confirmation', 'waiting'], ['Reschedule requested', 'attention']];
+  return `<div class="sheet-metrics appointment-summary">${statuses.map(([status, color]) => `
+    <div class="${color}">
+      <span>${status}</span>
+      <strong>${rows.filter(row => row[confirmationColumn] === status).length}</strong>
+    </div>`).join('')}</div>`;
 }
 
 const reportSections = [
@@ -370,7 +377,6 @@ function renderDailyReport() {
 
 document.querySelector('#samplecards').innerHTML = samples.map(([title, desc, heads, rows, nextStep], index) => {
   const [layout, sheetTitle, metadata] = worksheets[index];
-  const isCalendar = layout === 'schedule';
   return `
   <article class="card sample">
     <p class="sample-label"><em>${sampleLabel}</em></p>
@@ -381,13 +387,14 @@ document.querySelector('#samplecards').innerHTML = samples.map(([title, desc, he
         <div class="worksheet-title">${sheetTitle}</div>
         <p class="worksheet-meta">${metadata}</p>
         ${layout === 'track' ? taskDashboard(rows) : ''}
+        ${layout === 'schedule' ? appointmentSummary(rows, heads.indexOf('Confirmation Status')) : ''}
         ${layout === 'report' ? renderDailyReport() : `<table aria-labelledby="sample-title-${index}">
           <thead>
             <tr aria-hidden="true"><td class="sheet-index"></td>${heads.map((_, column) => `<td class="sheet-index">${String.fromCharCode(65 + column)}</td>`).join('')}</tr>
             <tr><td class="sheet-index" aria-hidden="true">1</td>${heads.map(heading => `<th scope="col">${heading}</th>`).join('')}</tr>
           </thead>
-          <tbody class="${isCalendar ? 'calendar-slots' : ''}">${rows.map((row, rowIndex) => `
-            <tr><td class="sheet-index" aria-hidden="true">${rowIndex + 2}</td>${row.map((cell, column) => isCalendar ? calendarCell(cell, column) : `<td>${renderSampleCell(cell, heads[column])}</td>`).join('')}</tr>
+          <tbody>${rows.map((row, rowIndex) => `
+            <tr><td class="sheet-index" aria-hidden="true">${rowIndex + 2}</td>${row.map((cell, column) => `<td>${renderSampleCell(cell, heads[column])}</td>`).join('')}</tr>
           `).join('')}</tbody>
         </table>`}
         ${nextStep ? `<p class="sheet-note">${nextStep}</p>` : ''}
