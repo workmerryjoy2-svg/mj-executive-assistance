@@ -1,409 +1,618 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Merry Joy Quijano — dependable virtual assistance and administrative support for business owners."><title>MJ Executive Assistance | Merry Joy Quijano</title><style>
-:root{--ink:#182b3b;--paper:#faf8f2;--sage:#dce5d8;--muted:#52635f;--line:#d8ddd5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}a{color:inherit}h1,h2,h3,p{margin:0 0 16px}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12}h1{font-size:clamp(44px,6.8vw,88px);letter-spacing:-.045em}h2{font-size:clamp(32px,4vw,52px);letter-spacing:-.035em}h3{font-size:19px;line-height:1.35}p{max-width:70ch}header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:5}nav,.wrap{max-width:1200px;margin:auto;padding:0 32px}nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:20px}nav ul{display:flex;gap:24px;list-style:none;padding:0;margin:0}nav a{text-decoration:none;font-size:14px}section{padding:88px 0;scroll-margin-top:80px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;align-items:center;padding-top:100px;padding-bottom:100px}.lead{font-size:20px;color:var(--muted)}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-block;text-decoration:none;padding:14px 21px;border:1px solid var(--ink);border-radius:4px;font-weight:600;font-size:14px;background:var(--ink);color:white}.btn.secondary{background:transparent;color:var(--ink)}.btn:hover{opacity:.8}.hero-art{background:var(--sage);padding:36px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;border-radius:120px 120px 8px 8px}.hero-portrait{display:block;width:100%;height:auto;border-radius:72px 72px 4px 4px}.hero-art hr{border:0;border-top:1px solid #9bab9a;width:100%}.hero-art p{margin:0}.band{background:var(--ink);color:var(--paper);padding:22px 0}.band .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);background:#fffefa;padding:26px;border-radius:8px}.card ul{padding-left:18px;font-size:14px;color:var(--muted);margin-bottom:0}.num{display:block;font:24px Georgia,serif;color:#637b67;margin-bottom:20px}.tint{background:#eef1e9}.split{display:grid;grid-template-columns:1fr 1.6fr;gap:60px}.timeline article{padding:24px 0;border-bottom:1px solid var(--line)}.timeline article:first-child{padding-top:0}.date{font-size:13px;color:var(--muted);font-weight:600}.tool-list{margin:0}.tool-list>div{padding:10px 0;border-bottom:1px solid var(--line)}.tool-list dt{font-weight:600}.tool-list dd{margin:0;color:var(--muted)}.samples{grid-template-columns:repeat(2,minmax(0,1fr))}
-.sample{min-width:0;overflow:hidden}
-.sample .sheet{overflow-x:auto;margin-top:20px;border:1px solid #c9ced6;background:#fff}
-.sample .sheet:focus-visible{outline:2px solid #1a73e8;outline-offset:3px}
-.sample table{border-collapse:collapse;width:100%;min-width:340px;color:#202124;background:#fff;font:12px/1.4 Arial,sans-serif}
-.sample th,.sample td{text-align:left;padding:7px 8px;border:1px solid #dadce0;vertical-align:top}
-.sample thead tr:last-child th:not(.sheet-index){background:#e8f0fe;color:#174ea6}
-.sample .sheet-index{width:24px;padding:4px;text-align:center;vertical-align:middle;background:#f1f3f4;color:#5f6368;font-weight:400;white-space:nowrap}
-.sample .sheet-status{display:inline-block;padding:1px 6px;border-radius:3px;font-weight:600}
-.sample .sheet-status.done{background:#e6f4ea;color:#137333}
-.sample .sheet-status.waiting{background:#fef7e0;color:#7c4a03}
-.sample .sheet-status.active{background:#e8f0fe;color:#174ea6}
-.sample .sheet-status.attention{background:#fce8e6;color:#a50e0e}
-.sample td a{color:#1155cc}
-.sample-next{margin:14px 0 0;font-size:14px}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Merry Joy Quijano provides remote executive and administrative support. Explore practical examples of scheduling, travel coordination, client follow-up and reporting.">
+  <title>MJ Executive Assistance | Merry Joy Quijano</title>
+  <style>
 
-#samplecards{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:24px}
-.hero-proof{font-size:15px;color:var(--muted);margin-top:-4px}.hero-proof strong{color:var(--ink)}#samplecards>details{border-top:1px solid var(--line);padding-top:18px}#samplecards>details>summary{cursor:pointer;font-weight:700;padding:8px 0}#samplecards>details>summary:focus-visible{outline:3px solid #976442;outline-offset:4px}.more-samples-grid{display:grid;gap:28px;margin-top:24px}.sheet-hint{margin:12px 0 0;font-size:12px;color:#52635f}
-.sample .sheet{background:#fff;color:#202124}
-.worksheet{min-width:620px;font:13px/1.45 Arial,sans-serif;--sheet-accent:#24558d;--sheet-tint:#e8f0fe}
-.worksheet.track{--sheet-accent:#713855;--sheet-tint:#f6eaf0}
-.worksheet.schedule{--sheet-accent:#475799;--sheet-tint:#ebefff}
-.worksheet.travel{--sheet-accent:#24665e;--sheet-tint:#e6f4ef}
-.worksheet.docs{--sheet-accent:#695181;--sheet-tint:#f2edf8}
-.worksheet.packages{--sheet-accent:#815321;--sheet-tint:#f9efdf}
-.worksheet-title{background:var(--sheet-accent);color:white;padding:12px 15px;font-size:16px;font-weight:700}
-.worksheet-meta{margin:0;max-width:none;padding:8px 15px;background:var(--sheet-tint);border-bottom:1px solid #dadce0}
-.sample .worksheet thead tr:last-child th{background:var(--sheet-tint);color:#202124}
-.worksheet .sheet-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:12px;background:#f8f9fa;border-bottom:1px solid #dadce0}
-.worksheet .sheet-metrics>div{padding:9px 12px;background:white;border:1px solid #dadce0}
-.sheet-metrics strong{display:block;font-size:20px;color:var(--sheet-accent)}
-.worksheet-bars{list-style:none;margin:0;padding:12px 15px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.worksheet-bars meter{display:block;width:100%;height:12px;accent-color:var(--sheet-accent)}
-.worksheet-bars meter::-webkit-meter-optimum-value{background:var(--sheet-accent)}
-.worksheet.schedule{min-width:920px;--sheet-accent:#344454;--sheet-tint:#edf2f6}
-.worksheet .appointment-summary .done{border-top:3px solid #378157}
-.worksheet .appointment-summary .waiting{border-top:3px solid #bf8a28}
-.worksheet .appointment-summary .attention{border-top:3px solid #bd6352}
-.schedule tbody tr:nth-child(even){background:#f8f9fa}
-.schedule tbody td:nth-child(3){white-space:nowrap}
-.worksheet .sheet-note{margin:0;max-width:none;padding:10px 15px;background:#f8f9fa}
-@media(max-width:620px){.worksheet{min-width:570px}}
-.worksheet.report{min-width:0;--sheet-accent:#344454;--sheet-tint:#edf2f6}
-.sample .report table{width:calc(100% - 24px);min-width:0;margin:12px;table-layout:auto}
-.sample .report caption{padding:8px;background:#e4ebf0;border:1px solid #dadce0;border-bottom:0;text-align:left;font-weight:700}
-.sample .report td:first-child{font-weight:600}
-.sample .report td{overflow-wrap:anywhere}
-.sample-label{margin-bottom:10px;color:#4b5563;font-size:12px;font-weight:600}
-.process{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}.process article{border-top:2px solid #9bad99;padding-top:18px}.contact{background:var(--ink);color:var(--paper)}.contact .eyebrow{color:#c4d5c2}.contact a{overflow-wrap:anywhere}.contact-links{display:grid;gap:12px}.contact-links a{display:block;border:1px solid #65757e;padding:14px 18px;text-decoration:none;border-radius:4px}.contact-links a:hover{background:#304653}.contact-links .contact-primary{background:var(--paper);color:var(--ink);border-color:var(--paper);font-weight:700}.contact-links .contact-primary:hover{background:var(--sage)}.contact-links .contact-primary small{color:var(--muted);font-weight:400}.contact-links small{display:block;color:#d0ded5}footer{padding:24px 0;font-size:13px}a:focus-visible,button:focus-visible{outline:3px solid #8aa98a;outline-offset:4px}.menu{display:none}@media(max-width:800px){.hero,.split{grid-template-columns:1fr;gap:28px}.hero-art{min-height:240px;max-width:420px}.grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}section{padding:60px 0}.hero{padding:60px 0}nav,.wrap{padding-left:22px;padding-right:22px}nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;border-bottom:1px solid var(--line)}nav ul.open{display:flex}.menu{display:block;background:transparent;border:1px solid var(--line);padding:9px 15px;color:var(--ink)}}@media(max-width:520px){.grid,.process{grid-template-columns:1fr}.buttons .btn{width:100%;text-align:center}.card{padding:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}nav a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid #976442;outline-offset:4px}.skip{position:absolute;left:12px;top:-100px;padding:8px 16px;background:#fff;color:#182b3b;z-index:10}.skip:focus{top:12px}@media(max-width:520px){nav,.wrap{padding-inline:20px}section{padding-block:56px}}.brand{display:block;flex:0 1 350px;min-width:0}.brand img{display:block;width:100%;height:auto}.menu{flex-shrink:0}@media(max-width:800px){.brand{max-width:310px}}@media(max-width:520px){.brand{max-width:240px}}</style></head><body><a class="skip" href="#home">Skip to content</a><header><nav aria-label="Main navigation"><a class="brand" href="#home"><img src="mj-executive-assistance-logo.png" alt="MJ Executive Assistance — home" width="2048" height="682"></a><button class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button><ul id="navlinks"><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#experience">Experience</a></li><li><a href="#samples">Work samples</a></li><li><a href="#contact">Contact</a></li></ul></nav></header><main id="home" tabindex="-1"><div class="wrap"><section class="hero"><div><p class="eyebrow">Virtual Assistant · Executive & Administrative Support</p><h1>Executive and administrative support for busy business owners</h1><p class="lead">I handle appointment scheduling, travel coordination and reporting so you can focus on running your business.</p><p class="hero-proof"><strong>Experience across:</strong> freelance virtual assistance, project reporting at Accenture, customer service and reception, and accuracy-focused scoring at Pearson.</p><div class="buttons"><a class="btn" href="#contact">Discuss your support needs</a><a class="btn secondary" href="#samples">View Work Samples</a></div></div><aside class="hero-art"><span class="eyebrow">Your administrative partner</span><img class="hero-portrait" src="merry-joy-quijano.png" alt="Professional portrait of Merry Joy Quijano" width="1086" height="1448" decoding="async"><hr><h3>Merry Joy Quijano</h3><p>Based in the Philippines · Supporting international clients remotely</p></aside></section></div><div class="band"><div class="wrap"><span>Organized operations</span><span>Clear communication</span><span>Careful execution</span><span>Accountable follow-through</span></div></div><section id="about"><div class="wrap split"><div><p class="eyebrow">About me</p><h2>Practical support. Professional care.</h2></div><div><p class="lead">I'm MJ, an Administrative and Executive Support professional with experience across freelance virtual assistance, project management and reporting, customer service and reception, and PTE test scoring at Pearson.</p><p>I help entrepreneurs, consultants and small business owners manage routine responsibilities with structure and attention to detail. I value accuracy, confidentiality, adaptability and clear communication, and I am comfortable working with established instructions and processes.</p><p>My approach is simple: understand what matters, keep tasks organized, communicate progress and follow through on assigned responsibilities.</p></div></div></section><section class="tint" id="services"><div class="wrap"><p class="eyebrow">Services</p><h2>Delegate the details.</h2><p class="lead">Practical administrative support for the work that keeps your business running.</p><div class="grid" id="servicecards"></div></div></section><section id="availability"><div class="wrap split"><div><h2>Availability &amp; working arrangements</h2><p>My working hours are flexible and depend on client requirements. I’m based in the Philippines and can arrange working-hour overlap with clients in the US, UK, Canada and Australia.</p></div><div><ul><li>Part-time support</li><li>Full-time support</li><li>Long-term or recurring support</li><li>Project-based support</li></ul><a class="btn" href="#contact">Discuss the right arrangement</a></div></div></section><section id="experience" class="tint"><div class="wrap split"><div><p class="eyebrow">Experience</p><h2>Experience behind the support.</h2><p>My freelance work included appointment scheduling, travel coordination and daily reporting. At Accenture, I prepared project reports. My roles at Concentrix and Pearson called for clear customer communication and careful use of scoring guidelines, respectively.</p><p><a href="#samples">See examples of trackers, schedules and daily reports.</a></p></div><div class="timeline"><article><p class="date">August 2025 – June 2026</p><h3>PTE Test Scorer — Pearson</h3><p>Applied scoring guidelines to English-language test responses, working independently and checking for consistency and accuracy.</p></article><article><p class="date">July 2024 – May 2025</p><h3>Freelance Virtual Assistant</h3><p>Appointment scheduling, flight and accommodation bookings, visa-process assistance, document editing, form completion, research, package tracking, end-of-day reporting and ad-hoc administrative tasks.</p></article><article><p class="date">May 2019 – June 2020</p><h3>Project Management Officer — Accenture</h3><p>Report generation using predefined scripts and preparation of custom reports.</p></article><article><p class="date">September 2017 – May 2019</p><h3>Receptionist — Concentrix</h3><p>Customer service, front-desk administration, scheduling and administrative support.</p></article></div></div></section><section><div class="wrap split"><div><h2>Tools &amp; platforms</h2></div><div><dl class="tool-list"><div><dt>Office productivity</dt><dd>Google Workspace, Microsoft Office, Microsoft 365</dd></div><div><dt>Task tracking and status updates</dt><dd>Trello, Azure Boards</dd></div><div><dt>File collaboration</dt><dd>SharePoint</dd></div><div><dt>Meetings and communication</dt><dd>Zoom, Microsoft Teams</dd></div><div><dt>HR systems</dt><dd>Workday</dd></div><div><dt>Time tracking</dt><dd>Hubstaff</dd></div><div><dt>PDF editing</dt><dd>Adobe Acrobat</dd></div><div><dt>Visual materials</dt><dd>Canva</dd></div></dl></div></div></section><section id="samples" class="tint"><div class="wrap"><p class="eyebrow">Portfolio</p><h2>Illustrative Work Samples</h2><p class="lead">Explore fictional examples of how I organize work I’ve handled professionally, including appointment scheduling, travel coordination and end-of-day reporting.</p><div class="grid samples" id="samplecards"></div></div></section><section><div class="wrap"><p class="eyebrow">How I work</p><h2>A clear process from start to finish.</h2><div class="process" id="process"></div></div></section><section id="contact" class="contact"><div class="wrap split"><div><p class="eyebrow">Get in touch</p><h2>What kind of administrative support do you need?</h2><p>Tell me what you’d like help with, your timeline, and any working hours you need covered.</p></div><div class="contact-links"><a class="contact-primary" href="mailto:merryjoy638@gmail.com">Email MJ <small>merryjoy638@gmail.com</small></a><a href="https://wa.me/639156051382">WhatsApp <small>+63 915 605 1382</small></a><a href="viber://chat?number=%2B639156051382">Viber <small>+63 915 605 1382 · Opens Viber if installed</small></a><a href="https://www.linkedin.com/in/merry-joy-quijano">LinkedIn <small>Merry Joy Quijano</small></a><a href="https://www.upwork.com/freelancers/~0197ab2f36fd600e91">Upwork <small>View freelancer profile</small></a></div></div></section></main><footer><div class="wrap">© 2026 Merry Joy Quijano · Virtual Assistant & Administrative Support</div></footer><script>
-const services=[['Calendar & Appointment Management','Keep your schedule clear and reduce the administrative work behind every appointment.',['Schedule and coordinate appointments','Manage rescheduling and confirmations','Coordinate service bookings','Maintain appointment trackers','Organize scheduling details']],['Travel Research & Booking Coordination','Make informed travel decisions with organized options and booking details.',['Research flights and accommodations','Compare travel options','Assist with flight and hotel bookings','Prepare itinerary outlines','Assist with visa-process documentation and checklists']],['Inbox, Customer & Front-Desk Support','Keep routine customer requests moving while important concerns reach you.',['Monitor the inbox and handle routine inquiries using client instructions','Coordinate appointment requests','Organize customer requests','Provide professional customer communication','Escalate concerns requiring client attention']],['Document & Administrative Support','Keep records usable, complete and easy to locate.',['Edit and format documents using Adobe Acrobat','Complete forms using supplied information','Organize digital files','Review documents for completeness','Maintain administrative records']],['Research & Information Support','Spend less time gathering information and more time making decisions.',['Conduct online research','Gather relevant information','Compare options','Prepare organized research summaries','Present findings for easier decision-making']],['Task Tracking & Administrative Reporting','Stay informed about completed work, outstanding items and next steps.',['Maintain task trackers','Monitor assigned responsibilities','Prepare end-of-day reports','Track pending tasks','Provide progress updates','Follow established workflows']]];
-document.querySelector('#servicecards').innerHTML=services.map(([title,desc,tasks],i)=>`<article class="card"><h3>${title}</h3><p>${desc}</p><ul>${tasks.map(t=>`<li>${t}</li>`).join('')}</ul></article>`).join('');
-const samples = [
-  [
-    "Administrative Task & Project Tracker",
-    "Track priorities, deadlines and handoffs across ongoing projects.",
-    [
-      "Task",
-      "Owner",
-      "Due",
-      "Status / next step"
-    ],
-    [
-      [
-        "Update onboarding checklist",
-        "MJ",
-        "Dec 7",
-        "Complete · shared for review"
-      ],
-      [
-        "Confirm kickoff availability",
-        "MJ",
-        "Dec 8",
-        "In progress · collect time slots"
-      ],
-      [
-        "Approve welcome packet",
-        "Project lead",
-        "Dec 9",
-        "Awaiting approval · follow up Dec 8"
-      ]
-    ]
-  ],
-  [
-    "Appointment & Scheduling Tracker",
-    "See how I track appointments, staff assignments, and confirmations that need follow-up.",
-    [
-      "Date / time (PHT)",
-      "Appointment",
-      "Status",
-      "Next action"
-    ],
-    [
-      [
-        "Dec 7 · 10 AM",
-        "Consultation",
-        "Confirmed",
-        "Send reminder"
-      ],
-      [
-        "Dec 8 · 2 PM",
-        "Service booking",
-        "Pending",
-        "Confirm slot"
-      ],
-      [
-        "Dec 9 · 11 AM",
-        "Team call",
-        "Reschedule",
-        "Request options"
-      ]
-    ]
-  ],
-  [
-    "End-of-Day Administrative Report",
-    "A daily handoff covering completed work, pending items and assigned follow-ups.",
-    [
-      "Task",
-      "Status",
-      "Update / next step"
-    ],
-    [
-      [
-        "Appointment requests",
-        "Complete",
-        "Tracker updated"
-      ],
-      [
-        "Travel research",
-        "For review",
-        "Options sent"
-      ],
-      [
-        "Form completion",
-        "Pending",
-        "Awaiting client details"
-      ],
-      [
-        "Tomorrow’s priority",
-        "Planned",
-        "Follow up on missing items"
-      ]
-    ]
-  ],
-  [
-    "Travel Itinerary & Booking Coordination",
-    "A trip itinerary with local times, booking references and confirmation follow-ups.",
-    [
-      "Date / local time",
-      "Travel item",
-      "Reference",
-      "Status / next step"
-    ],
-    [
-      [
-        "Jan 12 · 9:10 AM SGT",
-        "Flight · Singapore to Bangkok",
-        "DEMO-F01",
-        "Confirmed · check in online Jan 11"
-      ],
-      [
-        "Jan 12 · 3:00 PM ICT",
-        "Hotel check-in · Bangkok",
-        "DEMO-H01",
-        "Confirmed · checkout Jan 15 by noon"
-      ],
-      [
-        "Jan 15 · 4:40 PM ICT",
-        "Return flight · Bangkok to Singapore",
-        "DEMO-F02",
-        "Confirmed · save boarding pass"
-      ],
-      [
-        "Jan 15 · 1:00 PM ICT",
-        "Airport transfer",
-        "DEMO-T01",
-        "Pending · confirm pickup Jan 14"
-      ]
-    ]
-  ],
-  [
-    "Document Preparation & Form Completion",
-    "An Adobe Acrobat workflow for formatting a PDF, completing fields and preparing a review copy.",
-    [
-      "Document / step",
-      "Status",
-      "Review note / next step"
-    ],
-    [
-      [
-        "Workshop registration PDF",
-        "Formatted",
-        "Aligned fields and standardized date format"
-      ],
-      [
-        "Participant details",
-        "Entered",
-        "Checked against supplied information"
-      ],
-      [
-        "Billing contact",
-        "Pending",
-        "Request missing email before final review"
-      ],
-      [
-        "Final PDF",
-        "For approval",
-        "Save approved version in the project folder"
-      ]
-    ]
-  ],
-  [
-    "Online Research & Information Summary",
-    "Sample brief for a solo consultant comparing tools for booking introductory calls.",
-    [
-      "Option",
-      "Finding",
-      "Source"
-    ],
-    [
-      [
-        "Google Calendar",
-        "Share a booking page based on calendar availability.",
-        "<a href=\"https://support.google.com/calendar/answer/11608416\">Google Calendar Help</a>"
-      ],
-      [
-        "Microsoft Bookings",
-        "Customize a booking page and set scheduling policies.",
-        "<a href=\"https://support.microsoft.com/en-gb/office/customize-your-booking-page\">Microsoft Support</a>"
-      ]
-    ],
-    "Next step for this scenario. Check which tool the consultant’s current subscription includes, then test a booking and cancellation."
-  ],
-  [
-    "Package & Request Tracking Log",
-    "A single log for delivery updates, internal requests and follow-up dates.",
-    [
-      "Reference",
-      "Item / status",
-      "Expected",
-      "Latest update / follow-up"
-    ],
-    [
-      [
-        "DEMO-S01",
-        "Office supplies · in transit",
-        "Dec 9",
-        "Dispatched Dec 7 · check Dec 9"
-      ],
-      [
-        "DEMO-S02",
-        "Welcome packet · delivered",
-        "Dec 7",
-        "Delivered Dec 7 · confirm receipt Dec 8"
-      ],
-      [
-        "DEMO-R01",
-        "Replacement label · requested",
-        "Dec 10",
-        "Supplier notified Dec 7 · follow up Dec 9"
-      ]
-    ]
-  ]
-];
-const sampleLabel = 'Practice Project — Illustrative Sample, Not Client Work.';
-const statusColors = {
-  Complete: 'done', Confirmed: 'done', Delivered: 'done', Formatted: 'done', Entered: 'done',
-  Pending: 'waiting', 'Awaiting approval': 'waiting', Requested: 'waiting',
-  'In progress': 'active', 'In transit': 'active', 'For review': 'active', 'For approval': 'active', Planned: 'active',
-  Booked: 'active', 'Pending confirmation': 'waiting', 'Reschedule requested': 'attention'
-};
-
-function renderSampleCell(value, heading) {
-  if (!heading.includes('Status') && heading !== 'Item / status') return value;
-  return value.split(' · ').map(part => {
-    const status = part.charAt(0).toUpperCase() + part.slice(1);
-    const color = statusColors[status];
-    return color ? `<span class="sheet-status ${color}">${part}</span>` : part;
-  }).join(' · ');
+:root{--ink:#182b3b;--paper:#faf8f2;--sage:#dce5d8;--muted:#52635f;--line:#d8ddd5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}a{color:inherit}h1,h2,h3,p{margin:0 0 16px}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12}h1{font-size:clamp(44px,6.8vw,88px);letter-spacing:-.045em}h2{font-size:clamp(32px,4vw,52px);letter-spacing:-.035em}h3{font-size:19px;line-height:1.35}p{max-width:70ch}header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:5}nav,.wrap{max-width:1200px;margin:auto;padding:0 32px}nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:20px}nav ul{display:flex;gap:24px;list-style:none;padding:0;margin:0}nav a{text-decoration:none;font-size:14px}section{padding:88px 0;scroll-margin-top:80px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;align-items:center;padding-top:100px;padding-bottom:100px}.lead{font-size:20px;color:var(--muted)}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-block;text-decoration:none;padding:14px 21px;border:1px solid var(--ink);border-radius:4px;font-weight:600;font-size:14px;background:var(--ink);color:white}.btn.secondary{background:transparent;color:var(--ink)}.btn:hover{opacity:.8}.hero-art{background:var(--sage);padding:36px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;border-radius:120px 120px 8px 8px}.hero-portrait{display:block;width:100%;height:auto;border-radius:72px 72px 4px 4px}.hero-art hr{border:0;border-top:1px solid #9bab9a;width:100%}.hero-art p{margin:0}.band{background:var(--ink);color:var(--paper);padding:22px 0}.band .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);background:#fffefa;padding:26px;border-radius:8px}.card ul{padding-left:18px;font-size:14px;color:var(--muted);margin-bottom:0}.num{display:block;font:24px Georgia,serif;color:#637b67;margin-bottom:20px}.tint{background:#eef1e9}.split{display:grid;grid-template-columns:1fr 1.6fr;gap:60px}.timeline article{padding:24px 0;border-bottom:1px solid var(--line)}.timeline article:first-child{padding-top:0}.date{font-size:13px;color:var(--muted);font-weight:600}.tool-list{margin:0}.tool-list>div{padding:10px 0;border-bottom:1px solid var(--line)}.tool-list dt{font-weight:600}.tool-list dd{margin:0;color:var(--muted)}.process{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}.process article{border-top:2px solid #9bad99;padding-top:18px}.contact{background:var(--ink);color:var(--paper)}.contact .eyebrow{color:#c4d5c2}.contact a{overflow-wrap:anywhere}.contact-links{display:grid;gap:12px}.contact-links a{display:block;border:1px solid #65757e;padding:14px 18px;text-decoration:none;border-radius:4px}.contact-links a:hover{background:#304653}.contact-links .contact-primary{background:var(--paper);color:var(--ink);border-color:var(--paper);font-weight:700}.contact-links .contact-primary:hover{background:var(--sage)}.contact-links .contact-primary small{color:var(--muted);font-weight:400}.contact-links small{display:block;color:#d0ded5}footer{padding:24px 0;font-size:13px}a:focus-visible,button:focus-visible{outline:3px solid #8aa98a;outline-offset:4px}.menu{display:none}@media(max-width:800px){.hero,.split{grid-template-columns:1fr;gap:28px}.hero-art{min-height:240px;max-width:420px}.grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}section{padding:60px 0}.hero{padding:60px 0}nav,.wrap{padding-left:22px;padding-right:22px}nav ul{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;border-bottom:1px solid var(--line)}nav ul.open{display:flex}.menu{display:block;background:transparent;border:1px solid var(--line);padding:9px 15px;color:var(--ink)}}@media(max-width:520px){.grid,.process{grid-template-columns:1fr}.buttons .btn{width:100%;text-align:center}.card{padding:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}nav a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid #976442;outline-offset:4px}.skip{position:absolute;left:12px;top:-100px;padding:8px 16px;background:#fff;color:#182b3b;z-index:10}.skip:focus{top:12px}@media(max-width:520px){nav,.wrap{padding-inline:20px}section{padding-block:56px}}.brand{display:block;flex:0 1 350px;min-width:0}.brand img{display:block;width:100%;height:auto}.menu{flex-shrink:0}@media(max-width:800px){.brand{max-width:310px}}@media(max-width:520px){.brand{max-width:240px}}
+/* Keep work examples readable alongside the original portrait, typography and palette. */
+:root{--pine:#305e50;--accent:#e5ede2;--faint:#eef1e9;--surface:#fffefa;--offset:114px}
+[hidden]{display:none!important}
+html{scroll-behavior:auto}
+body{overflow-wrap:break-word}
+section,#home,#work-view,.case,.jump{scroll-margin-top:var(--offset)}
+nav{min-height:78px}.brand{flex-basis:264px}
+header nav ul{align-items:center}
+h1{font-size:clamp(47px,5.6vw,78px);line-height:1.06;text-wrap:balance}
+h1 em{color:var(--pine);font-weight:400;white-space:nowrap}
+.hero{padding-block:58px;gap:clamp(36px,6vw,95px);grid-template-columns:minmax(0,1.5fr) minmax(270px,1fr)}
+.hero .lead{max-width:50ch;font-size:clamp(17px,1.5vw,20px);margin-top:24px}
+.hero-art{max-width:374px;justify-self:end;width:100%;padding:24px 24px 20px;min-height:0;border-radius:130px 130px 8px 8px}
+.hero-portrait{border-radius:110px 110px 4px 4px}
+.hero-art h3{margin:14px 0 1px;font-size:17px}
+.hero-art hr{display:none}
+.hero-art p{font-size:14px}
+.band a{color:var(--paper);text-decoration:none}
+.band a:hover,.inline-link:hover,#servicecards a:hover,.case-footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.band .wrap{font-weight:500}
+.inline-link,#servicecards a,.case-footer a{color:var(--pine);font-weight:650;font-size:15px;text-decoration:none}
+#servicecards{margin-top:32px}
+#servicecards .card{display:flex;flex-direction:column;align-items:flex-start}
+#servicecards p{font-size:15px;color:var(--muted);margin-bottom:20px}
+#servicecards a{margin-top:auto}
+#availability{padding-top:0}
+#process{margin-top:36px}#process p{font-size:15px;color:var(--muted)}
+#samples{position:relative;padding-block:65px 84px}
+.jump{position:absolute;top:0;left:0}
+.scenario span{color:var(--muted);letter-spacing:.07em}
+#samples .eyebrow{margin-bottom:12px}
+.case-intro{font-size:18px;max-width:64ch;margin-bottom:25px}
+#audiences{border-bottom:1px solid #bfcdbf;display:flex;gap:32px;margin-bottom:32px}
+#audiences a{display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:580;padding:10px 0 14px;margin-bottom:-1px;border-bottom:3px solid transparent;text-decoration:none;color:var(--muted)}
+#audiences a[aria-current],#audiences a:hover{border-color:var(--pine);color:var(--pine)}
+#audiences a[aria-current]{font-weight:750}
+#work-view.active{display:grid;grid-template-columns:minmax(222px,27%) minmax(0,1fr);gap:clamp(24px,3.3vw,54px);align-items:start}
+.work-index{position:sticky;top:var(--offset);align-self:start}
+.index-label,.scenario,.case h4{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--pine);margin:0 0 8px}
+.index-label{padding:5px 0 12px;color:var(--muted)}
+#sample-index a{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:16px 14px;min-height:54px;border-bottom:1px solid var(--line);color:#344958;text-decoration:none;line-height:1.4;font-size:15px;font-weight:540}
+#sample-index a span:last-child{font-size:19px;line-height:1;color:#587367}
+#sample-index a:hover{background:#f0f1e9}
+#sample-index a[aria-current]{color:white;background:var(--ink);border-radius:4px;border-color:transparent}
+#sample-index a[aria-current] span:last-child{color:#dcead7}
+#sample-picker{display:none}
+#samplecards{min-width:0}
+.case{min-width:0;border:1px solid var(--line);background:var(--surface);border-radius:8px;--inset:clamp(23px,3vw,38px)}
+.case+.case{margin-top:28px}.active .case+.case{margin-top:0}
+.case:focus{outline:none}.case:focus-visible{outline:2px solid var(--pine);outline-offset:4px}
+.case-heading{padding:var(--inset) var(--inset) 0}
+.scenario{margin-bottom:12px}
+.case h3{font:normal clamp(28px,2.8vw,39px)/1.13 Georgia,serif;letter-spacing:-.028em;max-width:35ch;margin-bottom:13px;text-wrap:balance}
+.case p{max-width:none}
+.case .brief{margin:0;color:#41535b}
+.case-body{padding:22px var(--inset) 23px}
+.case h4{line-height:1.5;margin-bottom:6px}
+.case-body>p{margin:0}
+.case p:not(.scenario,.fine,.sample-label),.actions{font-size:16px;line-height:1.6}
+.case-body p+p{margin-top:14px}
+.counts{display:grid;grid-template-columns:repeat(3,1fr);margin:22px 0 0;padding:15px 0;background:var(--accent);border-radius:4px}
+.counts div{display:flex;flex-direction:column-reverse;padding:0 clamp(12px,1.7vw,26px);justify-content:flex-end}
+.counts div+div{border-left:1px solid #b7cbbc}
+.counts dt{font-size:13px;line-height:1.35;font-weight:600;margin-top:5px}
+.counts dd{font:31px/1 Georgia,serif;color:#285447;margin:0;font-variant-numeric:lining-nums}
+.example{margin-top:24px}
+.table-heading{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:0 0 11px;flex-wrap:wrap}
+.table-heading h4{margin:0;text-transform:none;color:var(--ink);font-size:15px;letter-spacing:0}
+.row-toggle{cursor:pointer;color:var(--pine);font:650 14px/1.35 system-ui,sans-serif;background:transparent;border-radius:4px;border:1px solid #9bb4a4;padding:10px 13px}
+.row-toggle:hover{background:var(--accent)}
+.case table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45;text-align:left;overflow-wrap:anywhere}
+.case th,.case td{padding:13px 12px;vertical-align:top;text-align:left}
+.case thead th{color:var(--paper);background:var(--ink);font-size:12.5px;font-weight:600;vertical-align:middle}
+.case tbody tr{border-bottom:1px solid #d8e1db}
+.case tbody tr:nth-child(even){background:#f2f5ef}
+.case tbody th{font-weight:650;width:22%}
+.case td{color:#344959}
+.case small{display:block;color:var(--muted);font-size:12.8px;font-weight:440;margin-top:3px}
+.case td a,.case th a{color:var(--pine);text-underline-offset:3px}
+#scheduling td:nth-child(2){width:22%}
+#scheduling td:nth-child(3){width:19%}
+#travel td:nth-child(3){min-width:105px}
+#projects td:last-child{width:33%}
+#daily-report td:last-child{width:40%}
+#research th[scope=row]{width:26%}
+#documents td:nth-child(2){width:20%}
+.state{display:block;font-weight:680;color:#34516c;margin-bottom:3px}
+.state.ok{color:#306549}.state.wait{color:#8c5513}.state.change{color:#9d452b}
+.case-note,.actions{margin:22px 0 0;color:var(--ink)}
+.case-note{padding:2px 0 2px 17px;border-left:3px solid #91ad94}
+.case-note p{margin:0}
+.actions dt{font-weight:650;margin-bottom:4px}
+.actions dd{margin:0}
+.case-body .fine{font-size:13px;color:var(--muted);margin:10px 0 0}
+.result{margin-top:22px;padding:18px 21px;background:var(--faint);border-radius:4px}
+.result p{margin-bottom:0}
+.case-body .sample-label{margin:18px 0 0;color:#546760;font-size:12.5px;font-style:italic}
+.case-footer{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding-top:14px}
+.case-footer a{padding:8px 0}
+@media(max-width:980px){
+  #work-view.active{grid-template-columns:minmax(193px,25%) minmax(0,1fr);gap:22px}
+  #sample-index a{padding:12px;font-size:14px}
+  .case th,.case td{padding:11px 8px}
+  .case table{font-size:13px}
+  .band .wrap{gap:10px;font-size:13px}
+  nav ul{gap:16px}
+}
+@media(max-width:800px){
+  :root{--offset:94px}
+  .brand{max-width:228px}
+  header nav ul{align-items:stretch;padding:12px 24px 20px;gap:0}
+  nav li a{display:block;padding:10px 0}
+  .hero{grid-template-columns:minmax(0,1fr) minmax(215px,36%);gap:26px;padding-block:48px}
+  .hero-art{padding:18px;border-radius:90px 90px 7px 7px}
+  .hero-portrait{border-radius:75px 75px 4px 4px}
+  h1{font-size:clamp(39px,6.3vw,50px)}
+  .hero .eyebrow{font-size:11px}
+  .hero-art p{font-size:13px}
+  #samples{padding-block:52px}
+  #audiences{gap:20px;margin-bottom:21px}
+  #audiences a{font-size:14px}
+  .band .wrap{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:14px}
+  #work-view.active{display:block}
+  .work-index{position:static;margin:0 0 16px}
+  .index-label{margin-bottom:0;padding:0 0 7px;font-size:11px}
+  #sample-index{display:none}
+  #sample-picker{display:block;width:100%;max-width:100%;padding:13px 10px;border-radius:4px;border:1px solid var(--ink);background-color:var(--ink);color:white;font:600 16px/1.4 system-ui,sans-serif}
+  #sample-picker option{color:var(--ink);background:white}
+  .case th,.case td{padding:12px 10px}
+  .case table{font-size:14px}
+  .case-footer a{font-size:14px}
+}
+@media(max-height:650px){.work-index{position:static}}
+@media(max-width:650px){
+  .hero{grid-template-columns:1fr;gap:35px;padding-block:38px}
+  h1{font-size:clamp(39px,9.5vw,53px)}
+  .hero .lead{margin-top:19px}
+  .hero-art{justify-self:center;max-width:310px;border-radius:105px 105px 8px 8px}
+  .hero-portrait{border-radius:90px 90px 4px 4px}
+  .hero .buttons{margin-top:23px}
+  .band .wrap{column-gap:16px;line-height:1.5;font-size:13px}
+  .case-intro{font-size:16px;margin-bottom:20px}
+  #audiences{display:grid;grid-template-columns:1fr 1fr;gap:7px;border:0;margin-bottom:20px}
+  #audiences a{font-size:13px;text-align:center;padding:9px 4px;min-height:44px;margin:0;border-radius:4px;line-height:1.3;border:1px solid #b9caba}
+  #audiences a[aria-current]{background:var(--accent);border-color:var(--pine)}
+  .case{--inset:18px}
+  .case-body{padding-top:18px}
+  .case h3{font-size:28px}
+  .case p:not(.scenario,.fine,.sample-label),.actions{font-size:15px}
+  .counts dt{font-size:12px}.counts dd{font-size:27px}
+  .counts div{padding:0 9px;overflow-wrap:anywhere}
+  .example,.counts,.result,.actions,.case-note{margin-top:18px}
+  .result{padding:14px}
+  .table-heading{gap:10px}
+  .row-toggle{width:100%;padding-block:12px}
+  .case table,.case thead,.case tbody,.case tbody tr{display:block}
+  .case thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .case tbody tr{padding:13px 12px;border-top:1px solid var(--line);border-bottom:0}
+  .case tbody tr:last-child{border-bottom:1px solid var(--line)}
+  .case table tbody tr :is(td,th[scope=row]){width:auto!important;padding:0;min-width:0}
+  .case table tbody tr th[scope=row]{display:block;font-size:15px;margin-bottom:8px}
+  .case table tbody tr th small{display:inline-block;margin:0 0 0 8px}
+  .case table tbody tr td{display:grid;grid-template-columns:minmax(0,32%) minmax(0,1fr);gap:0 12px;margin-top:7px}
+  .case table tbody td::before{content:attr(data-label);color:var(--muted);font-size:12.5px;line-height:1.55}
+  .case td>span{grid-column:2;min-width:0}
+  #work-view.active .case{scroll-margin-top:calc(var(--offset) + 100px)}
+  .case td .state{margin-bottom:0}
+  .case small{margin-top:1px}
+}
+@media(max-width:375px){
+  .brand{max-width:190px}
+  .case table tbody tr td{display:block}
+  .case table tbody td::before{display:block;font-weight:650;margin-block:5px 1px}
+  .case td>span{display:block}
+  nav,.wrap{padding-inline:15px}
+  .case{--inset:14px}.case h3{font-size:25px}
+  .case-footer{gap:5px}.case-footer a{font-size:13px}
+  .counts div{padding-inline:6px}
+  .counts dt{font-size:11.5px}
+  #sample-picker{padding-inline:6px}
+}
+@media print{
+  header,.buttons,.band,.work-index,#audiences,.case-footer,.row-toggle{display:none!important}
+  #work-view.active{display:block}
+  .case[hidden]{display:block!important}
+  .case{break-before:page}
+  .case tbody tr[hidden]{display:table-row!important}
+  .case tbody tr{break-inside:avoid}
 }
 
 
-const taskRows = [
-  ['ONB-01','Update onboarding checklist','MJ','High','Dec 7','Complete','Shared with project lead'],
-  ['ONB-02','Confirm kickoff availability','MJ','High','Dec 8','In progress','Collect remaining time slots'],
-  ['ONB-03','Approve welcome packet','Project lead','High','Dec 9','Awaiting approval','Follow up Dec 8'],
-  ['OPS-01','Refresh contact directory','MJ','Medium','Dec 9','In progress','Verify two team addresses'],
-  ['OPS-02','File signed vendor forms','MJ','Medium','Dec 7','Complete','Archived in vendor folder'],
-  ['OPS-03','Review January coverage','Project lead','Medium','Dec 10','Awaiting approval','Send proposed coverage'],
-  ['RPT-01','Compile weekly activity report','MJ','Medium','Dec 10','In progress','Add Friday figures'],
-  ['RPT-02','Update action log','MJ','Low','Dec 7','Complete','Marked resolved items']
-];
-samples[0][2] = ['ID','Task','Owner','Priority','Due','Status','Follow-up'];
-samples[0][3] = taskRows;
-
-samples[1][2] = ['Day / Date','Time Block (PHT)','Client / Contact','Appointment Type','Assigned Staff','Booking Status','Confirmation Status','Notes'];
-samples[1][3] = [
-  ['Mon, Dec 7','09:00–09:30','Avery Hale','Intro call','Maya Cruz','Booked','Confirmed','Call details sent'],
-  ['Mon, Dec 7','14:00–14:30','Jordan Bell','Planning call','Leo Santos','Booked','Confirmed','Agenda attached'],
-  ['Tue, Dec 8','10:00–10:45','Casey Morgan','Document review','Nina Reyes','Booked','Pending confirmation','Reminder sent Monday'],
-  ['Tue, Dec 8','15:00–15:30','Riley Foster','Follow-up call','Maya Cruz','Booked','Confirmed','Video link shared'],
-  ['Wed, Dec 9','09:30–10:00','Sam Rivera','Schedule review','Iris Lim','Booked','Confirmed','Availability received'],
-  ['Wed, Dec 9','13:00–13:30','Alex Quinn','Project check-in','Leo Santos','Booked','Reschedule requested','Awaiting alternate time'],
-  ['Thu, Dec 10','11:00–11:30','Taylor Reed','Intake call','Nina Reyes','Booked','Pending confirmation','Follow up by Wednesday'],
-  ['Thu, Dec 10','16:00–16:30','Drew Ellis','Planning call','Maya Cruz','Booked','Confirmed','Time zone checked'],
-  ['Fri, Dec 11','10:30–11:00','Blair Hayes','Weekly wrap-up','Iris Lim','Booked','Confirmed','Summary to follow']
-];
-
-const worksheets = [
-  ['track','Project task dashboard','Onboarding, operations and reporting · Week of Dec 7, 2026'],
-  ['schedule','Weekly appointment schedule','Week of Dec 7–11, 2026 · Fictional appointments · Philippine Time (PHT)'],
-  ['report','Daily administrative handoff','Monday, Dec 7, 2026 · Prepared by MJ'],
-  ['travel','Trip itinerary and booking register','Singapore ↔ Bangkok · Jan 12–15, 2027 · All times local'],
-  ['docs','Document preparation and review register','Workshop registration packet · Review copy'],
-  ['research','Scheduling tool comparison','Scenario: A solo consultant needs a booking page for introductory calls'],
-  ['packages','Delivery and request register','Office operations · Week of Dec 7, 2026']
-];
-
-function taskDashboard(rows) {
-  const stages = ['Complete','In progress','Awaiting approval'];
-  return `<div class="sheet-metrics">
-    <div><strong>${rows.length}</strong>Total tasks</div>
-    <div><strong>${rows.filter(row => row[5] === 'Complete').length}</strong>Completed</div>
-    <div><strong>${rows.filter(row => row[3] === 'High' && row[5] !== 'Complete').length}</strong>Open high-priority tasks</div>
+  </style>
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<header><nav aria-label="Main navigation"><a class="brand" href="#home"><img src="mj-executive-assistance-logo.png" alt="MJ Executive Assistance — home" width="2164" height="727"></a><button type="button" class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button><ul id="navlinks"><li><a href="#samples">Work samples</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
+<main id="home" tabindex="-1">
+  <div class="wrap">
+    <section class="hero" aria-labelledby="intro">
+      <div>
+        <p class="eyebrow">Virtual assistant · Executive &amp; administrative support</p>
+        <h1 id="intro">When plans change, I handle the <em>follow-up.</em></h1>
+        <p class="lead">I’m MJ Quijano. I coordinate appointments, travel and paperwork for business owners. If a meeting moves, I check for conflicts, update the invite and confirm the new time with everyone involved.</p>
+        <div class="buttons">
+          <a class="btn" href="#samples">Explore work samples</a>
+          <a class="btn secondary" href="#contact">Discuss your support needs</a>
+        </div>
+      </div>
+      <aside class="hero-art"><img class="hero-portrait" src="merry-joy-quijano.png" alt="Professional portrait of Merry Joy Quijano" width="1086" height="1448" decoding="async"><hr><h3>Merry Joy Quijano</h3><p>Cebu, Philippines · Remote support</p></aside>
+    </section>
   </div>
-  <ul class="worksheet-bars">${stages.map(stage => {
-    const count = rows.filter(row => row[5] === stage).length;
-    return `<li>${stage} · ${count}<meter min="0" max="${rows.length}" value="${count}" aria-label="${stage}: ${count} of ${rows.length}"></meter></li>`;
-  }).join('')}</ul>`;
-}
+  <div class="band"><div class="wrap">
+    <a href="#scheduling">Appointment scheduling</a>
+    <a href="#travel">Travel coordination</a>
+    <a href="#documents">Document preparation</a>
+    <a href="#daily-report">Daily reporting</a>
+  </div></div>
 
-function appointmentSummary(rows, confirmationColumn) {
-  const statuses = [['Confirmed', 'done'], ['Pending confirmation', 'waiting'], ['Reschedule requested', 'attention']];
-  return `<div class="sheet-metrics appointment-summary">${statuses.map(([status, color]) => `
-    <div class="${color}">
-      <span>${status}</span>
-      <strong>${rows.filter(row => row[confirmationColumn] === status).length}</strong>
-    </div>`).join('')}</div>`;
-}
-
-const reportSections = [
-  {
-    title: 'Completed Tasks',
-    columns: ['Item', 'Update'],
-    rows: [
-      ['Updated the Oak weekly status log', 'Checked the final entries and filed the report copy.'],
-      ['Confirmed the Willow appointment', 'Sent the confirmed time and meeting details to the assigned staff.'],
-      ['Reviewed Brookfield deliveries', 'Updated tracking notes for three open shipments.']
-    ]
-  },
-  {
-    title: 'Pending Items',
-    columns: ['Item', 'Current status'],
-    rows: [
-      ['Cedar document revisions', 'Draft v2 is ready for final review. The approved copy is due Dec 9.'],
-      ['Meadow folder cleanup', 'Archived one folder. Two folders still need duplicate checks.']
-    ]
-  },
-  {
-    title: 'Follow-ups Required',
-    columns: ['Next step', 'Owner', 'Due (PHT)'],
-    rows: [
-      ['Ask the vendor for a revised ETA on the delayed Brookfield shipment and update the tracking log.', 'MJ', 'Dec 9, 10 AM'],
-      ['Review Cedar draft v2 and send approval or edits.', 'Project lead', 'Dec 10, 3 PM']
-    ]
-  }
-];
-
-function renderDailyReport() {
-  return reportSections.map(({title, columns, rows}) => `
-    <table>
-      <caption>${title}</caption>
-      <thead><tr>${columns.map(column => `<th scope="col">${column}</th>`).join('')}</tr></thead>
-      <tbody>${rows.map(row => `<tr>${row.map(cell => `<td>${cell}</td>`).join('')}</tr>`).join('')}</tbody>
-    </table>
-  `).join('');
-}
-
-document.querySelector('#samplecards').innerHTML = samples.map(([title, desc, heads, rows, nextStep], index) => {
-  const [layout, sheetTitle, metadata] = worksheets[index];
-  const moreOpen = index === 3 ? '<details class="more-samples"><summary>View four more sample types</summary><div class="more-samples-grid">' : '';
-  const moreClose = index === 6 ? '</div></details>' : '';
-  return `
-  ${moreOpen}<article class="card sample">
-    <p class="sample-label"><em>${sampleLabel}</em></p>
-    <h3 id="sample-title-${index}">${title}</h3>
-    <p>${desc}</p>
-    <div class="sheet" role="region" tabindex="0" aria-labelledby="sample-title-${index}">
-      ${layout === 'report' ? '' : '<p class="sheet-hint">Swipe or scroll inside this sample to view all columns.</p>'}
-      <div class="worksheet ${layout}">
-        <div class="worksheet-title">${sheetTitle}</div>
-        <p class="worksheet-meta">${metadata}</p>
-        ${layout === 'track' ? taskDashboard(rows) : ''}
-        ${layout === 'schedule' ? appointmentSummary(rows, heads.indexOf('Confirmation Status')) : ''}
-        ${layout === 'report' ? renderDailyReport() : `<table aria-labelledby="sample-title-${index}">
-          <thead>
-            <tr aria-hidden="true"><td class="sheet-index"></td>${heads.map((_, column) => `<td class="sheet-index">${String.fromCharCode(65 + column)}</td>`).join('')}</tr>
-            <tr><td class="sheet-index" aria-hidden="true">1</td>${heads.map(heading => `<th scope="col">${heading}</th>`).join('')}</tr>
-          </thead>
-          <tbody>${rows.map((row, rowIndex) => `
-            <tr><td class="sheet-index" aria-hidden="true">${rowIndex + 2}</td>${row.map((cell, column) => `<td>${renderSampleCell(cell, heads[column])}</td>`).join('')}</tr>
-          `).join('')}</tbody>
-        </table>`}
-        ${nextStep ? `<p class="sheet-note">${nextStep}</p>` : ''}
+  <section id="samples" aria-labelledby="work-title">
+    <span class="jump" id="clinics"></span><span class="jump" id="consultants"></span><span class="jump" id="founders"></span>
+    <div class="wrap">
+      <p class="eyebrow">Portfolio</p>
+      <h2 id="work-title" aria-live="polite">Work samples</h2>
+      <p class="lead case-intro">Explore seven practice projects, or choose your type of business to see three examples that fit your day.</p>
+      <div id="audiences" aria-label="Work samples by business type" role="group" hidden>
+        <a href="#samples" data-audience="samples">All samples</a>
+        <a href="#clinics" data-audience="clinics">Clinics &amp; studios</a>
+        <a href="#consultants" data-audience="consultants">Coaches &amp; consultants</a>
+        <a href="#founders" data-audience="founders">Founders &amp; teams</a>
+      </div>
+      <div id="work-view">
+        <div class="work-index" hidden>
+          <p class="index-label" id="index-label">Choose a work sample</p>
+          <div id="sample-index" role="group" aria-labelledby="index-label">
+            <a href="#scheduling" data-case="scheduling"><span>Appointment scheduling</span><span aria-hidden="true">→</span></a>
+            <a href="#projects" data-case="projects"><span>Project tracking</span><span aria-hidden="true">→</span></a>
+            <a href="#daily-report" data-case="daily-report"><span>End-of-day reporting</span><span aria-hidden="true">→</span></a>
+            <a href="#travel" data-case="travel"><span>Travel coordination</span><span aria-hidden="true">→</span></a>
+            <a href="#documents" data-case="documents"><span>Documents and forms</span><span aria-hidden="true">→</span></a>
+            <a href="#research" data-case="research"><span>Research and recommendations</span><span aria-hidden="true">→</span></a>
+            <a href="#requests" data-case="requests"><span>Delivery and request tracking</span><span aria-hidden="true">→</span></a>
+          </div>
+          <select id="sample-picker" aria-labelledby="index-label"></select>
+        </div>
+        <div id="samplecards">
+          <article id="scheduling" class="case" aria-labelledby="scheduling-title" tabindex="-1">
+        <div class="case-heading">
+          <p class="scenario">Studio calendar <span>· Practice project</span></p>
+          <h3 id="scheduling-title">Nine bookings. Which three need a follow-up?</h3>
+          <p class="brief">A wellness studio has nine appointments on the calendar. The manager needs to know which clients are coming in before assigning staff for the week.</p>
+        </div>
+        <div class="case-body">
+          <h4>My approach</h4>
+          <p>I’d compare each Google Calendar entry with the latest email reply, then flag unanswered requests and time changes separately. I’d keep the original slot until the guest accepts a new one.</p>
+          <dl class="counts"><div><dt>Confirmed</dt><dd>6</dd></div><div><dt>Awaiting reply</dt><dd>2</dd></div><div><dt>Reschedule</dt><dd>1</dd></div></dl><div class="example">
+          <div class="table-heading"><h4>Dec 7–11, 2026 · Philippine time</h4><button class="row-toggle" type="button" aria-expanded="false" data-collapse="Show 3 follow-ups" hidden>Show all 9 bookings</button></div>
+          <table aria-label="Dec 7–11, 2026 · Philippine time">
+            <thead><tr><th scope="col">Date and time (PHT)</th><th scope="col">Guest</th><th scope="col">Team member</th><th scope="col">Next step</th></tr></thead>
+            <tbody>
+              <tr data-secondary><th scope="row" data-label="Date and time (PHT)">Mon, Dec 7<small>09:00–09:30</small></th><td data-label="Guest"><span>Avery Hale<small>Studio tour</small></span></td><td data-label="Team member"><span>Maya Cruz</span></td><td data-label="Next step"><span><span class="state ok">Confirmed</span>Sent directions and arrival time.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Date and time (PHT)">Mon, Dec 7<small>14:00–14:30</small></th><td data-label="Guest"><span>Jordan Bell<small>Private session</small></span></td><td data-label="Team member"><span>Leo Santos</span></td><td data-label="Next step"><span><span class="state ok">Confirmed</span>Room reserved.</span></td></tr>
+              <tr><th scope="row" data-label="Date and time (PHT)">Tue, Dec 8<small>10:00–10:45</small></th><td data-label="Guest"><span>Casey Morgan<small>New client intake</small></span></td><td data-label="Team member"><span>Nina Reyes</span></td><td data-label="Next step"><span><span class="state wait">Awaiting reply</span>Check Monday’s reminder for a reply. If needed, call before closing.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Date and time (PHT)">Tue, Dec 8<small>15:00–15:30</small></th><td data-label="Guest"><span>Riley Foster<small>Membership call</small></span></td><td data-label="Team member"><span>Maya Cruz</span></td><td data-label="Next step"><span><span class="state ok">Confirmed</span>Call details sent.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Date and time (PHT)">Wed, Dec 9<small>09:30–10:00</small></th><td data-label="Guest"><span>Sam Rivera<small>Studio orientation</small></span></td><td data-label="Team member"><span>Iris Lim</span></td><td data-label="Next step"><span><span class="state ok">Confirmed</span>Welcome email sent.</span></td></tr>
+              <tr><th scope="row" data-label="Date and time (PHT)">Wed, Dec 9<small>13:00–13:30</small></th><td data-label="Guest"><span>Alex Quinn<small>Private session</small></span></td><td data-label="Team member"><span>Leo Santos</span></td><td data-label="Next step"><span><span class="state change">Reschedule</span>Get two times from Leo. Move the invite once Alex chooses.</span></td></tr>
+              <tr><th scope="row" data-label="Date and time (PHT)">Thu, Dec 10<small>11:00–11:30</small></th><td data-label="Guest"><span>Taylor Reed<small>Intro consultation</small></span></td><td data-label="Team member"><span>Nina Reyes</span></td><td data-label="Next step"><span><span class="state wait">Awaiting reply</span>Follow up by Wednesday and update Nina.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Date and time (PHT)">Thu, Dec 10<small>16:00–16:30</small></th><td data-label="Guest"><span>Drew Ellis<small>Trial session</small></span></td><td data-label="Team member"><span>Maya Cruz</span></td><td data-label="Next step"><span><span class="state ok">Confirmed</span>Sent first-visit instructions.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Date and time (PHT)">Fri, Dec 11<small>10:30–11:00</small></th><td data-label="Guest"><span>Blair Hayes<small>Progress check</small></span></td><td data-label="Team member"><span>Iris Lim</span></td><td data-label="Next step"><span><span class="state ok">Confirmed</span>Room reserved.</span></td></tr>
+            </tbody>
+          </table>
+        </div><div class="case-note"><h4>Reply to Alex</h4><p>Hi Alex, I’ll check Leo’s availability and send you two options. I’ll leave Wednesday’s appointment in place until we agree on the new time.</p></div>
+          <div class="result"><h4>Expected outcome</h4><p>The manager can plan coverage for six confirmed bookings and keep Leo’s slot on hold for Alex. Only Casey and Taylor still need confirmation.</p></div>
+          <p class="sample-label">Practice Project — Illustrative Sample, Not Client Work.</p>
+        </div>
+      </article>
+      <article id="projects" class="case" aria-labelledby="projects-title" tabindex="-1">
+        <div class="case-heading">
+          <p class="scenario">Client onboarding <span>· Practice project</span></p>
+          <h3 id="projects-title">What could delay the kickoff?</h3>
+          <p class="brief">The team is preparing to welcome a new client. Of eight tasks on the weekly list, two could hold up the kickoff.</p>
+        </div>
+        <div class="case-body">
+          <h4>My approach</h4>
+          <p>I’d assign each task in Trello, then review the open items by priority in Google Sheets. I can gather the remaining meeting times while the project lead reviews the welcome packet.</p>
+          <dl class="counts"><div><dt>Tasks</dt><dd>8</dd></div><div><dt>Completed</dt><dd>3</dd></div><div><dt>Urgent items</dt><dd>2</dd></div></dl><div class="example">
+          <div class="table-heading"><h4>Priority review · Week of Dec 7, 2026</h4><button class="row-toggle" type="button" aria-expanded="false" data-collapse="Show 2 priorities" hidden>Show all 8 tasks</button></div>
+          <table aria-label="Priority review · Week of Dec 7, 2026">
+            <thead><tr><th scope="col">Task</th><th scope="col">Owner and due date</th><th scope="col">Status</th><th scope="col">Follow-up</th></tr></thead>
+            <tbody>
+              <tr data-secondary><th scope="row" data-label="Task">Onboarding checklist<small>ONB-01 · High priority</small></th><td data-label="Owner and due date"><span>MJ<small>Dec 7</small></span></td><td data-label="Status"><span><span class="state ok">Complete</span></span></td><td data-label="Follow-up"><span>Shared with the project lead.</span></td></tr>
+              <tr><th scope="row" data-label="Task">Kickoff availability<small>ONB-02 · High priority</small></th><td data-label="Owner and due date"><span>MJ<small>Dec 8</small></span></td><td data-label="Status"><span><span class="state ">In progress</span></span></td><td data-label="Follow-up"><span>Collect the last two time slots.</span></td></tr>
+              <tr><th scope="row" data-label="Task">Welcome packet<small>ONB-03 · High priority</small></th><td data-label="Owner and due date"><span>Project lead<small>Dec 9</small></span></td><td data-label="Status"><span><span class="state wait">Needs approval</span></span></td><td data-label="Follow-up"><span>Ask for sign-off on Dec 8.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Task">Contact directory<small>OPS-01 · Medium priority</small></th><td data-label="Owner and due date"><span>MJ<small>Dec 9</small></span></td><td data-label="Status"><span><span class="state ">In progress</span></span></td><td data-label="Follow-up"><span>Verify two team addresses.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Task">Signed vendor forms<small>OPS-02 · Medium priority</small></th><td data-label="Owner and due date"><span>MJ<small>Dec 7</small></span></td><td data-label="Status"><span><span class="state ok">Complete</span></span></td><td data-label="Follow-up"><span>Filed in the vendor folder.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Task">January coverage<small>OPS-03 · Medium priority</small></th><td data-label="Owner and due date"><span>Project lead<small>Dec 10</small></span></td><td data-label="Status"><span><span class="state wait">Needs approval</span></span></td><td data-label="Follow-up"><span>Review the proposed schedule.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Task">Weekly activity report<small>RPT-01 · Medium priority</small></th><td data-label="Owner and due date"><span>MJ<small>Dec 10</small></span></td><td data-label="Status"><span><span class="state ">In progress</span></span></td><td data-label="Follow-up"><span>Add the latest figures before the review.</span></td></tr>
+              <tr data-secondary><th scope="row" data-label="Task">Action log<small>RPT-02 · Low priority</small></th><td data-label="Owner and due date"><span>MJ<small>Dec 7</small></span></td><td data-label="Status"><span><span class="state ok">Complete</span></span></td><td data-label="Follow-up"><span>Closed resolved items.</span></td></tr>
+            </tbody>
+          </table>
+        </div><div class="case-note"><h4>Request to the project lead</h4><p>Could you review the welcome packet by 3 pm on December 8? That leaves time for changes before it goes to the client on December 9. I’ll collect the remaining kickoff times.</p></div>
+          <div class="result"><h4>Expected outcome</h4><p>The lead can act on the approval request without sorting through routine work. The kickoff can move ahead as soon as the packet and meeting time are ready.</p></div>
+          <p class="sample-label">Practice Project — Illustrative Sample, Not Client Work.</p>
+        </div>
+      </article>
+      <article id="daily-report" class="case" aria-labelledby="daily-report-title" tabindex="-1">
+        <div class="case-heading">
+          <p class="scenario">Team handoff <span>· Practice project</span></p>
+          <h3 id="daily-report-title">Which decision can’t wait until Wednesday?</h3>
+          <p class="brief">It’s Monday afternoon. Three projects have updates and a document needs sign-off before Wednesday. The owner needs to see what requires a decision first thing Tuesday.</p>
+        </div>
+        <div class="case-body">
+          <h4>My approach</h4>
+          <p>I’d check Trello against the delivery dates, put the time-sensitive decision at the top of my email and give every open item an owner and a deadline.</p>
+          <div class="case-note"><h4>Monday, Dec 7 · Decision for Tuesday</h4><p>Please send approval or edits for Cedar draft v2 by 3 pm on December 8. If you’re unavailable, who can review it that afternoon? The approved copy is due at noon on December 9.</p></div><div class="example">
+          <div class="table-heading"><h4>Open work · Philippine time</h4></div>
+          <table aria-label="Open work · Philippine time">
+            <thead><tr><th scope="col">Workstream</th><th scope="col">Owner</th><th scope="col">Due (PHT)</th><th scope="col">Next action</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-label="Workstream">Cedar</th><td data-label="Owner"><span>Business owner</span></td><td data-label="Due (PHT)"><span>Dec 8, 3 pm</span></td><td data-label="Next action"><span>Approve draft v2 or return edits.</span></td></tr>
+              <tr><th scope="row" data-label="Workstream">Meadow</th><td data-label="Owner"><span>MJ</span></td><td data-label="Due (PHT)"><span>Dec 8, 4 pm</span></td><td data-label="Next action"><span>Check the two remaining folders for duplicates.</span></td></tr>
+              <tr><th scope="row" data-label="Workstream">Brookfield</th><td data-label="Owner"><span>MJ</span></td><td data-label="Due (PHT)"><span>Dec 9, 10 am</span></td><td data-label="Next action"><span>Request a new delivery estimate and update the log.</span></td></tr>
+              <tr><th scope="row" data-label="Workstream">Cedar</th><td data-label="Owner"><span>MJ</span></td><td data-label="Due (PHT)"><span>Dec 9, noon</span></td><td data-label="Next action"><span>Send the approved copy and file the final version.</span></td></tr>
+            </tbody>
+          </table>
+        </div><dl class="actions"><div><dt>Completed today</dt><dd>I filed the Oak report, confirmed the Willow appointment and updated three Brookfield shipments. One delayed delivery still needs a date.</dd></div></dl>
+          <div class="result"><h4>Expected outcome</h4><p>The owner can approve the draft or name a reviewer on Tuesday. If I’m still waiting at 3 pm, I can follow up while there’s time for edits.</p></div>
+          <p class="sample-label">Practice Project — Illustrative Sample, Not Client Work.</p>
+        </div>
+      </article>
+      <article id="travel" class="case" aria-labelledby="travel-title" tabindex="-1">
+        <div class="case-heading">
+          <p class="scenario">Executive travel <span>· Practice project</span></p>
+          <h3 id="travel-title">The flight is booked. Is the ride to the airport?</h3>
+          <p class="brief">A founder’s hotel and return flight are confirmed. The driver hasn’t accepted the pickup, and the airport transfer needs to fit between checkout and departure.</p>
+        </div>
+        <div class="case-body">
+          <h4>My approach</h4>
+          <p>I’d put each booking in Google Calendar in local time, match the references to the confirmations and work backward from the airline’s check-in cutoff. The 3 hours and 40 minutes between pickup and departure must cover both the drive and airport check-in.</p>
+          <div class="example">
+          <div class="table-heading"><h4>Singapore to Bangkok and back · Jan 2027</h4></div>
+          <table aria-label="Singapore to Bangkok and back · Jan 2027">
+            <thead><tr><th scope="col">Local date and time</th><th scope="col">Booking</th><th scope="col">Reference</th><th scope="col">Status and next step</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-label="Local date and time">Jan 12<small>9:10 am SGT</small></th><td data-label="Booking"><span>Singapore to Bangkok</span></td><td data-label="Reference"><span>DEMO-F01</span></td><td data-label="Status and next step"><span><span class="state ok">Confirmed</span>Check in online January 11.</span></td></tr>
+              <tr><th scope="row" data-label="Local date and time">Jan 12<small>3 pm ICT</small></th><td data-label="Booking"><span>Bangkok hotel</span></td><td data-label="Reference"><span>DEMO-H01</span></td><td data-label="Status and next step"><span><span class="state ok">Confirmed</span>Check out by noon on January 15.</span></td></tr>
+              <tr><th scope="row" data-label="Local date and time">Jan 15<small>1 pm ICT</small></th><td data-label="Booking"><span>Hotel to airport</span></td><td data-label="Reference"><span>DEMO-T01</span></td><td data-label="Status and next step"><span><span class="state wait">Pending</span>Confirm the pickup by noon on January 14.</span></td></tr>
+              <tr><th scope="row" data-label="Local date and time">Jan 15<small>4:40 pm ICT</small></th><td data-label="Booking"><span>Return to Singapore</span></td><td data-label="Reference"><span>DEMO-F02</span></td><td data-label="Status and next step"><span><span class="state ok">Confirmed</span>Save a copy of the boarding pass.</span></td></tr>
+            </tbody>
+          </table>
+        </div><p class="fine">SGT is Singapore time (UTC+8). ICT is Bangkok time (UTC+7).</p><div class="case-note"><h4>Backup plan</h4><p>If the driver hasn’t replied by noon in Bangkok on January 14, I’d call the provider and check earlier options with the hotel. I’d verify the first reservation’s status before replacing it.</p></div>
+          <div class="result"><h4>Expected outcome</h4><p>The traveler has time to choose a backup and can check the departure, transfer and reservation numbers in one place.</p></div>
+          <p class="sample-label">Practice Project — Illustrative Sample, Not Client Work.</p>
+        </div>
+      </article>
+      <article id="documents" class="case" aria-labelledby="documents-title" tabindex="-1">
+        <div class="case-heading">
+          <p class="scenario">Workshop registration <span>· Practice project</span></p>
+          <h3 id="documents-title">Who should receive the invoice?</h3>
+          <p class="brief">A coach needs a registration form ready for review. The attendee’s details are complete, but the billing contact is missing. The person attending may be different from the person paying.</p>
+        </div>
+        <div class="case-body">
+          <h4>My approach</h4>
+          <p>I’d turn the Word document into a fillable PDF in Adobe Acrobat, test the fields in order and compare every entry with the registration request. I’d ask for the missing address before requesting approval.</p>
+          <div class="example">
+          <div class="table-heading"><h4>Workshop form · Review log</h4></div>
+          <table aria-label="Workshop form · Review log">
+            <thead><tr><th scope="col">Review step</th><th scope="col">Status</th><th scope="col">Check or next action</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-label="Review step">PDF layout</th><td data-label="Status"><span><span class="state ok">Checked</span></span></td><td data-label="Check or next action"><span>Align fields and use the same date format throughout.</span></td></tr>
+              <tr><th scope="row" data-label="Review step">Participant details</th><td data-label="Status"><span><span class="state ok">Checked</span></span></td><td data-label="Check or next action"><span>Match the name, workshop and date to the supplied details.</span></td></tr>
+              <tr><th scope="row" data-label="Review step">Billing contact</th><td data-label="Status"><span><span class="state wait">Missing</span></span></td><td data-label="Check or next action"><span>Ask the participant to confirm the inbox for invoices.</span></td></tr>
+              <tr><th scope="row" data-label="Review step">Final copy</th><td data-label="Status"><span><span class="state wait">On hold</span></span></td><td data-label="Check or next action"><span>Check the reply, reopen the saved form and obtain approval before filing.</span></td></tr>
+            </tbody>
+          </table>
+        </div><div class="case-note"><h4>Message to the participant</h4><p>Hi Mina, where should we send the invoice for your January 14 workshop? If someone else handles billing, please share their preferred billing email. I’ll update the form and send it back for review.</p></div>
+          <div class="result"><h4>Expected outcome</h4><p>The organizer can approve a complete form and send the invoice to a verified contact. The draft stays separate from the approved copy.</p></div>
+          <p class="sample-label">Practice Project — Illustrative Sample, Not Client Work.</p>
+        </div>
+      </article>
+      <article id="research" class="case" aria-labelledby="research-title" tabindex="-1">
+        <div class="case-heading">
+          <p class="scenario">Consulting practice <span>· Practice project</span></p>
+          <h3 id="research-title">Can clients book a call with tools you already use?</h3>
+          <p class="brief">A solo consultant wants clients to book a 20-minute introduction without a long email exchange. The first question is what their current subscription already includes.</p>
+        </div>
+        <div class="case-body">
+          <h4>My approach</h4>
+          <p>I’d compare the providers’ documentation with the consultant’s calendar, notice period and account settings. Then I’d test the simplest available option from a guest’s perspective.</p>
+          <div class="example">
+          <div class="table-heading"><h4>Booking tools · Decision brief</h4></div>
+          <table aria-label="Booking tools · Decision brief">
+            <thead><tr><th scope="col">Option</th><th scope="col">What it offers</th><th scope="col">What I’d verify</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-label="Option">Google Calendar<small><a href="https://support.google.com/calendar/answer/11608416">Google Calendar Help</a></small></th><td data-label="What it offers"><span>Share a booking page based on calendar availability.</span></td><td data-label="What I’d verify"><span>Does the plan cover the schedule and check the right calendars for conflicts?</span></td></tr>
+              <tr><th scope="row" data-label="Option">Microsoft Bookings<small><a href="https://support.microsoft.com/en-gb/office/customize-your-booking-page">Microsoft Support</a></small></th><td data-label="What it offers"><span>Set booking intervals and minimum notice for appointments.</span></td><td data-label="What I’d verify"><span>Is Bookings included and enabled for the consultant’s account?</span></td></tr>
+            </tbody>
+          </table>
+        </div><div class="case-note"><h4>My recommendation</h4><p>If the consultant uses Google Calendar, I’d test its booking page first. For a Microsoft 365 account with a minimum notice requirement, I’d start with Bookings.</p></div><dl class="actions"><div><dt>Before sharing</dt><dd>Book a test call from a different time zone, check that the slot disappears, then cancel and confirm that the time reopens.</dd></div></dl>
+          <div class="result"><h4>Expected outcome</h4><p>The consultant can choose a tool based on the account they have and see how the booking process works before sending a link to clients.</p></div>
+          <p class="sample-label">Practice Project — Illustrative Sample, Not Client Work.</p>
+        </div>
+      </article>
+      <article id="requests" class="case" aria-labelledby="requests-title" tabindex="-1">
+        <div class="case-heading">
+          <p class="scenario">Studio operations <span>· Practice project</span></p>
+          <h3 id="requests-title">Did the welcome kit reach the new member?</h3>
+          <p class="brief">A studio has shipped a welcome kit. The carrier marked it delivered, but the new member hasn’t confirmed receipt. The studio wants to resolve any issue before the first session.</p>
+        </div>
+        <div class="case-body">
+          <h4>My approach</h4>
+          <p>I’d keep the request open in Google Sheets, record the carrier scan and set a date to check directly with the recipient. I’d handle the delivery address privately.</p>
+          <div class="example">
+          <div class="table-heading"><h4>Request log · Week of Dec 7, 2026</h4></div>
+          <table aria-label="Request log · Week of Dec 7, 2026">
+            <thead><tr><th scope="col">Item and reference</th><th scope="col">Latest update</th><th scope="col">My next step</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-label="Item and reference">Welcome kit<small>DEMO-S02</small></th><td data-label="Latest update"><span><span class="state wait">Check receipt</span>Carrier marked it delivered Dec 7.</span></td><td data-label="My next step"><span>Dec 8 · Confirm receipt with the member.</span></td></tr>
+              <tr><th scope="row" data-label="Item and reference">Office supplies<small>DEMO-S01</small></th><td data-label="Latest update"><span><span class="state ">In transit</span>Dispatched Dec 7.</span></td><td data-label="My next step"><span>Dec 9 · Check the delivery estimate and flag any delay.</span></td></tr>
+              <tr><th scope="row" data-label="Item and reference">Replacement label<small>DEMO-R01</small></th><td data-label="Latest update"><span><span class="state ">Requested</span>Supplier notified Dec 7.</span></td><td data-label="My next step"><span>Dec 9 · Follow up before the Dec 10 deadline.</span></td></tr>
+            </tbody>
+          </table>
+        </div><div class="case-note"><h4>Message to the member</h4><p>Hi Jo, the carrier marked your welcome kit as delivered on Monday. Did it reach you? If you’re still waiting, I’ll check with the carrier and update you this afternoon.</p></div><dl class="actions"><div><dt>Closing the request</dt><dd>Log the member’s confirmation. If the kit is missing, open a carrier inquiry, record the reference and schedule the promised update.</dd></div></dl>
+          <div class="result"><h4>Expected outcome</h4><p>The front desk can tell the member when to expect an update and keep the request open until the kit arrives.</p></div>
+          <p class="sample-label">Practice Project — Illustrative Sample, Not Client Work.</p>
+        </div>
+      </article>
+          <div class="case-footer" hidden>
+            <a class="case-contact" href="#contact">Discuss similar work</a>
+            <a id="next-sample" href="#projects">Next sample <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
       </div>
     </div>
-  </article>${moreClose}`;
-}).join('');
-document.querySelector('#process').innerHTML=[['Understand','Clarify your priorities, instructions and expectations.'],['Organize','Arrange tasks, information and deadlines.'],['Execute','Complete assigned tasks carefully and efficiently.'],['Communicate','Provide updates and flag pending items or blockers.'],['Follow Through','Make sure assigned responsibilities are properly tracked.']].map(([t,d],i)=>`<article><h3>${t}</h3><p>${d}</p></article>`).join('');const menu=document.querySelector('.menu'),links=document.querySelector('#navlinks');menu.addEventListener('click',()=>{let open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));</script></body></html>
+  </section>
+
+  <section id="about" class="tint"><div class="wrap split">
+    <div><p class="eyebrow">About me</p><h2>From the front desk to remote support</h2></div>
+    <div>
+      <p class="lead">I’m Merry Joy Quijano, an executive and administrative assistant based in Cebu, Philippines.</p>
+      <p>As a freelance virtual assistant, I booked travel around my clients’ appointments, tracked open requests and sent end-of-day updates. A flight confirmation was only part of the job. I also had to check how the timing fit the rest of the day.</p>
+      <p>Preparing project reports at Accenture taught me to look for the next decision a project lead needed to make. If an approval is holding up a task, I’ll tell you what’s due, what I’ve already done and when I need your decision.</p>
+      <a class="inline-link" href="#projects">See how I prioritize open tasks <span aria-hidden="true">→</span></a>
+    </div>
+  </div></section>
+
+  <section id="services"><div class="wrap">
+    <p class="eyebrow">Services</p><h2>What I can manage for you</h2>
+    <div class="grid" id="servicecards">
+      <article class="card"><h3>Appointments &amp; scheduling</h3><p>When a client needs a new time, I check availability, confirm the change with both sides and update reminders so the old slot is released.</p><a href="#scheduling">See the weekly schedule <span aria-hidden="true">→</span></a></article>
+        <article class="card"><h3>Travel planning &amp; bookings</h3><p>I compare flights and stays against your commitments, organize reservation details and flag unconfirmed transfers before you leave.</p><a href="#travel">Review a trip itinerary <span aria-hidden="true">→</span></a></article>
+        <article class="card"><h3>Inbox &amp; client support</h3><p>I reply to routine questions using your guidelines, track promised updates and bring unusual requests to you with the details you need.</p><a href="#requests">Read a client follow-up <span aria-hidden="true">→</span></a></article>
+        <article class="card"><h3>Documents &amp; forms</h3><p>I organize digital files, prepare forms in Adobe Acrobat and follow up on missing details before sending you a copy for approval.</p><a href="#documents">See a document review <span aria-hidden="true">→</span></a></article>
+        <article class="card"><h3>Research &amp; comparisons</h3><p>I narrow the options using your requirements, check the sources and explain what I’d test before you spend time or money on a new tool.</p><a href="#research">Compare two booking tools <span aria-hidden="true">→</span></a></article>
+        <article class="card"><h3>Task tracking &amp; reporting</h3><p>I track deadlines, check progress with the people doing the work and send a short daily update that puts decisions first.</p><a href="#daily-report">Read a daily update <span aria-hidden="true">→</span></a></article>
+    </div>
+  </div></section>
+  <section id="availability"><div class="wrap split"><div><h2>Availability &amp; working arrangements</h2><p>My working hours are flexible and depend on client requirements. I’m based in the Philippines and can arrange working-hour overlap with clients in the US, UK, Canada and Australia.</p></div><div><ul><li>Part-time support</li><li>Full-time support</li><li>Long-term or recurring support</li><li>Project-based support</li></ul><a class="btn" href="#contact">Discuss the right arrangement</a></div></div></section>
+  <section id="experience" class="tint"><div class="wrap split">
+    <div>
+      <p class="eyebrow">Experience</p><h2>My professional background</h2>
+      <p>My work has ranged from coordinating a busy front desk to checking English test responses against detailed scoring guidelines.</p>
+      <a class="inline-link" href="#daily-report">Read a sample end-of-day report <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="timeline">
+      <article><p class="date">August 2025 – June 2026</p><h3>PTE Test Scorer — Pearson</h3><p>I assessed English test responses against a standard rubric and checked my scoring for consistency while working independently.</p></article>
+      <article><p class="date">July 2024 – May 2025</p><h3>Freelance Virtual Assistant</h3><p>I managed appointments, booked flights and accommodation, and assisted with visa applications. I also prepared forms, researched options, tracked deliveries and reported outstanding requests each day.</p></article>
+      <article><p class="date">May 2019 – June 2020</p><h3>Project Management Officer — Accenture</h3><p>I maintained project dashboards, ran recurring reports using existing scripts and prepared weekly and custom reports for project leads.</p></article>
+      <article><p class="date">September 2017 – May 2019</p><h3>Receptionist — Concentrix</h3><p>I answered calls, welcomed visitors, coordinated meeting room bookings and directed requests to the right teams.</p></article>
+    </div>
+  </div></section>
+  <section><div class="wrap split"><div><h2>Tools &amp; platforms</h2></div><div><dl class="tool-list"><div><dt>Office productivity</dt><dd>Google Workspace, Microsoft Office, Microsoft 365</dd></div><div><dt>Task tracking and status updates</dt><dd>Trello, Azure Boards</dd></div><div><dt>File collaboration</dt><dd>SharePoint</dd></div><div><dt>Meetings and communication</dt><dd>Zoom, Microsoft Teams</dd></div><div><dt>HR systems</dt><dd>Workday</dd></div><div><dt>Time tracking</dt><dd>Hubstaff</dd></div><div><dt>PDF editing</dt><dd>Adobe Acrobat</dd></div><div><dt>Visual materials</dt><dd>Canva</dd></div></dl></div></div></section>
+  <section class="tint"><div class="wrap"><p class="eyebrow">How I work</p><h2>From the first request to the daily update</h2><div class="process" id="process"><article><h3>Set priorities</h3><p>We agree on deadlines, preferred tools and which decisions need your approval.</p></article><article><h3>Organize</h3><p>I turn requests into tasks with an owner, a due date and a next step.</p></article><article><h3>Coordinate</h3><p>I confirm changes with the people affected and update the shared record.</p></article><article><h3>Flag delays</h3><p>If a deadline is at risk, I explain what’s missing and suggest a way forward.</p></article><article><h3>Report back</h3><p>You get a short update on completed work, open items and decisions due.</p></article></div></div></section>
+  <section id="contact" class="contact"><div class="wrap split"><div><p class="eyebrow">Get in touch</p><h2>What would you like to hand over?</h2><p>Tell me which task keeps interrupting your day, what you use to manage it and when you need coverage. I’ll suggest a practical first step.</p></div><div class="contact-links"><a class="contact-primary" href="mailto:merryjoy638@gmail.com">Email MJ <small>merryjoy638@gmail.com</small></a><a href="https://wa.me/639156051382">WhatsApp <small>+63 915 605 1382</small></a><a href="viber://chat?number=%2B639156051382">Viber <small>+63 915 605 1382 · Opens Viber if installed</small></a><a href="https://www.linkedin.com/in/merry-joy-quijano">LinkedIn <small>Merry Joy Quijano</small></a><a href="https://www.upwork.com/freelancers/~0197ab2f36fd600e91">Upwork <small>View freelancer profile</small></a></div></div></section></main><footer><div class="wrap">© 2026 Merry Joy Quijano · Virtual Assistant & Administrative Support</div></footer>
+<script>
+(() => {
+  const menu = document.querySelector('.menu');
+  const links = document.querySelector('#navlinks');
+  function setMenu(open) {
+    links.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', String(open));
+  }
+  menu.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+  links.addEventListener('click', () => setMenu(false));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && links.classList.contains('open')) {
+      setMenu(false);
+      menu.focus();
+    }
+  });
+
+  // The HTML contains complete examples even when scripts are disabled.
+  const view = document.getElementById('work-view');
+  const cases = Array.from(view.querySelectorAll('.case'));
+  const caseLinks = Array.from(view.querySelectorAll('[data-case]'));
+  const audienceBar = document.getElementById('audiences');
+  const audienceLinks = Array.from(audienceBar.querySelectorAll('[data-audience]'));
+  const picker = document.getElementById('sample-picker');
+  const next = document.getElementById('next-sample');
+  const groups = {
+    samples: cases.map(item => item.id),
+    clinics: ['scheduling', 'requests', 'daily-report'],
+    consultants: ['research', 'projects', 'documents'],
+    founders: ['projects', 'travel', 'daily-report']
+  };
+  const workTitle = document.getElementById('work-title');
+  const intro = document.querySelector('.case-intro');
+  const index = document.getElementById('sample-index');
+  const copy = {
+    samples: [workTitle.textContent, intro.textContent],
+    clinics: ['For clinics and studios', 'Your front desk needs to know who’s coming in, which clients are waiting for an answer and what the next shift should pick up. These three samples show how I’d keep track.'],
+    consultants: ['For coaches and consultants', 'When a new client wants to work with you, I’d help them book an intro call, get their paperwork ready and flag anything that could delay your first session.'],
+    founders: ['For founders and teams', 'See how I’d keep an approval from delaying a kickoff, check a travel plan and turn several team updates into one clear request for your decision.']
+  };
+  let group = 'samples';
+
+  view.querySelectorAll('.row-toggle').forEach(button => {
+    const rows = button.closest('.example').querySelectorAll('tr[data-secondary]');
+    const expand = button.textContent;
+    function toggle(extended) {
+      rows.forEach(row => row.hidden = !extended);
+      button.setAttribute('aria-expanded', String(extended));
+      button.textContent = extended ? button.dataset.collapse : expand;
+    }
+    button.addEventListener('click', () => toggle(button.getAttribute('aria-expanded') !== 'true'));
+    toggle(false);
+    button.hidden = false;
+  });
+
+  function selectCase(id, audience) {
+    group = audience;
+    const list = groups[group];
+    const active = document.getElementById(id);
+    workTitle.textContent = copy[group][0];
+    intro.textContent = copy[group][1];
+    if (index.dataset.group !== group) {
+      list.forEach(key => index.append(caseLinks.find(link => link.dataset.case === key)));
+      index.dataset.group = group;
+    }
+    audienceLinks.forEach(a => {
+      if (a.dataset.audience === group) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
+    caseLinks.forEach(a => {
+      const key = a.dataset.case;
+      a.hidden = !list.includes(key);
+      if (key === id) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+    cases.forEach(article => article.hidden = article !== active);
+    picker.replaceChildren(...list.map(key => {
+      const a = caseLinks.find(link => link.dataset.case === key);
+      return new Option(a.firstElementChild.textContent, key, false, key === id);
+    }));
+    const nextId = list[(list.indexOf(id)+1) % list.length];
+    next.href = '#' + nextId;
+    next.setAttribute('aria-label', 'Next sample, ' + caseLinks.find(a => a.dataset.case === nextId).firstElementChild.textContent);
+  }
+  function route(key, inside, scroll) {
+    const isGroup = Object.hasOwn(groups,key);
+    if (!isGroup && !groups.samples.includes(key)) return false;
+    const target = isGroup ? key : inside && groups[group].includes(key) ? group : 'samples';
+    selectCase(isGroup ? groups[target][0] : key, target);
+    if (scroll) {
+      const start = isGroup ? document.getElementById('samples') : view;
+      start.scrollIntoView({block:'start',behavior:'instant'});
+    }
+    return true;
+  }
+  function navigate(key, inside) {
+    if (!route(key,inside,true)) return;
+    if (location.hash !== '#' + key) history.pushState({group}, '', '#' + key);
+    else history.replaceState({group}, '', '#' + key);
+  }
+  function restore() {
+    const key = location.hash.slice(1);
+    if (!Object.hasOwn(groups, key) && !groups.samples.includes(key)) return false;
+    const previous = history.state && history.state.group;
+    group = Object.hasOwn(groups,previous) ? previous : 'samples';
+    return route(key, Boolean(previous), true);
+  }
+
+  view.classList.add('active');
+  view.querySelector('.work-index').hidden = false;
+  view.querySelector('.case-footer').hidden = false;
+  audienceBar.hidden = false;
+  selectCase(groups.samples[0], 'samples');
+  if (location.hash) restore();
+  window.addEventListener('hashchange',restore);
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const key = link.hash.slice(1);
+    if (!Object.hasOwn(groups,key) && !groups.samples.includes(key)) return;
+    e.preventDefault();
+    navigate(key,view.contains(link));
+    if (Object.hasOwn(groups,key) && !audienceBar.contains(link)) {
+      workTitle.setAttribute('tabindex','-1');
+      workTitle.focus({preventScroll:true});
+    } else if (link === next || !document.getElementById('samples').contains(link)) {
+      view.querySelector('.case:not([hidden])').focus({preventScroll:true});
+    }
+  });
+  picker.addEventListener('change', () => navigate(picker.value,true));
+})();
+
+</script>
+</body>
+</html>
